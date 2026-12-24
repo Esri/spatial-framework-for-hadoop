@@ -66,9 +66,9 @@ public class BinUtils {
 		double down = (extentMax - y) / binSize;
 		double over = (x - extentMin) / binSize;
 		
-		double xmin = extentMin + (over * binSize);
+		double xmin = extentMin + ((long)over * binSize);
 		double xmax = xmin + binSize;
-		double ymax = extentMax - (down * binSize);
+		double ymax = extentMax - ((long)down * binSize);
 		double ymin = ymax - binSize;
 		
 		envelope.setCoords(xmin, ymin, xmax, ymax);
